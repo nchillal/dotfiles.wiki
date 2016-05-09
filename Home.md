@@ -1,3 +1,2 @@
-Welcome to the dotfiles wiki!
-
-I currently have vimrc and zshrc file in this repo. 
+# Welcome to the dotfiles wiki!
+I currently maintain vimrc and zshrc files in this repo. 
